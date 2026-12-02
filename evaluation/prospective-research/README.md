@@ -1,6 +1,8 @@
 # Prospective operating-hypothesis evaluation
 
-**Frozen 21 October 2026 (Asia/Almaty) · Three hypotheses · Zero observed outcomes.**
+**Frozen 21 October 2026 (Asia/Almaty) · Three hypotheses · Zero observed outcomes at the freeze.**
+
+**10 November follow-up: all three outcomes scored.** Mean Brier score is **0.26166667**, versus **0.25** for the fixed 50% benchmark; lower is better. The subjective probabilities performed slightly worse than that benchmark on this tiny sample. [Dated findings and source scope](FOLLOW_UP_2026-11-10.md) · [Computed scorecard](RESULTS_2026-11-10.json) · [Retrieved source fingerprints](SOURCES_2026-11-10.json). The original predictions, freeze and empty `STATUS.json` remain unchanged. No independent human adjudication or investment-performance claim is made.
 
 This adds prospective evaluation to the existing [source-extraction comparison](../claim-accuracy/README.md). It tests narrow research judgments from the [water/waste monitor](../../examples/water-waste/README.md), not extraction accuracy, equity returns, causal climate effects or investment alpha. Probabilities are explicitly subjective, uncalibrated assistant judgments; they are not model-estimated confidence intervals or historical hit rates.
 
@@ -30,6 +32,7 @@ From the repository root:
 
 ```bash
 python evaluation/prospective-research/score.py --check
+python evaluation/prospective-research/score.py --as-of 2026-11-10
 python evaluation/prospective-research/score.py --as-of 2026-11-30
 ```
 

@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-11-10",
+  "events": [
+    {
+      "brier_score": 0.4225,
+      "id": "XYL-2026Q3",
+      "naive_brier_score": 0.25,
+      "outcome": 0,
+      "source_url": "https://www.xylem.com/en-us/about-xylem/newsroom/press-releases/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth/",
+      "value": 0
+    },
+    {
+      "brier_score": 0.2025,
+      "id": "VLTO-2026Q3",
+      "naive_brier_score": 0.25,
+      "outcome": 1,
+      "source_url": "https://investors.veralto.com/2026-10-29-Veralto-Reports-Third-Quarter-2026-Results",
+      "value": 5.1
+    },
+    {
+      "brier_score": 0.16,
+      "id": "WM-2026Q3",
+      "naive_brier_score": 0.25,
+      "outcome": 1,
+      "source_url": "https://investors.wm.com/static-files/27084d1f-cc94-4720-97ef-533fae506491",
+      "value": -0.4
+    }
+  ],
+  "frozen_on": "2026-10-21",
+  "mean_brier_score": 0.26166667,
+  "naive_mean_brier_score": 0.25,
+  "pending": [],
+  "scope": "Operating hypotheses only; subjective probabilities, tiny correlated sample, no alpha claim.",
+  "scored_count": 3,
+  "status": "SCORED",
+  "total_predictions": 3
+}
