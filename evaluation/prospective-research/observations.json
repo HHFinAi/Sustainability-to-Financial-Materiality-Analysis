@@ -1,4 +1,45 @@
 {
-  "observations": [],
-  "note": "No Q3 2026 outcomes observed by the 21 October 2026 freeze. Future observations require first-release primary evidence."
+  "observations": [
+    {
+      "id": "XYL-2026Q3",
+      "period": "2026Q3",
+      "metric": "group_organic_revenue_growth",
+      "unit": "percent_yoy",
+      "value": 0,
+      "published_on": "2026-10-27",
+      "retrieved_on": "2026-11-10",
+      "source_url": "https://www.xylem.com/en-us/about-xylem/newsroom/press-releases/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth/",
+      "locator": "Third Quarter Results / Highlights, second bullet; Reported vs. Organic Revenue reconciliation, Quarter Ended September 30, Xylem Inc., final organic % change column",
+      "reviewer": "OpenAI assistant: primary-source inspection; independent human review not performed",
+      "precision_note": "First-release headline says flat organically; reconciliation publishes (0%) at whole-percentage precision. Record 0 at that precision, not the later Form 10-Q organic decline of 0.3%. Neither exceeds 1.0%."
+    },
+    {
+      "id": "VLTO-2026Q3",
+      "period": "2026Q3",
+      "metric": "group_core_sales_growth",
+      "unit": "percent_yoy",
+      "value": 5.1,
+      "published_on": "2026-10-29",
+      "retrieved_on": "2026-11-10",
+      "source_url": "https://investors.veralto.com/2026-10-29-Veralto-Reports-Third-Quarter-2026-Results",
+      "locator": "Key Third Quarter 2026 Results, first bullet; group non-GAAP core sales growth",
+      "reviewer": "OpenAI assistant: primary-source inspection; independent human review not performed",
+      "precision_note": "Use group core growth of 5.1%, not total sales growth of 7.5% or Water Quality segment core growth of 6.4%."
+    },
+    {
+      "id": "WM-2026Q3",
+      "period": "2026Q3",
+      "metric": "collection_and_disposal_total_volume_growth",
+      "unit": "percent_yoy",
+      "value": -0.4,
+      "published_on": "2026-10-27",
+      "retrieved_on": "2026-11-10",
+      "source_url": "https://investors.wm.com/static-files/27084d1f-cc94-4720-97ef-533fae506491",
+      "locator": "Earnings release PDF page 1, KEY HIGHLIGHTS FOR THE THIRD QUARTER OF 2026, second bullet",
+      "reviewer": "OpenAI assistant: primary-source inspection; independent human review not performed",
+      "precision_note": "Use unadjusted collection/disposal volume decline of 0.4%; do not substitute workday-adjusted decline of 0.5% in the same bullet or summary table."
+    }
+  ],
+  "note": "The original 21 October 2026 freeze had no observed outcomes. These first-release Q3 observations were retrieved on 10 November 2026; predictions, freeze, source inputs and original STATUS.json remain unchanged.",
+  "review_status": "AI-assisted source inspection only; no independent human adjudication or research approval."
 }

@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-11-10",
+  "sources": [
+    {
+      "id": "XYL_Q326",
+      "url": "https://www.xylem.com/en-us/about-xylem/newsroom/press-releases/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth/",
+      "resolved_url": "https://www.xylem.com/en-us/about-xylem/newsroom/press-releases/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth/",
+      "retrieved_at": "2026-11-10T08:47:20.199454+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "size_bytes": 535452,
+      "sha256": "0e2f6d147e6807a2729e7319ce7a38a6dc2bbc5f104a66ab132bb03d1d2ad27b",
+      "published_on": "2026-10-27",
+      "title": "Xylem Reports Third Quarter 2026 Results and Announces Strategic Actions to Accelerate Growth",
+      "locator": "Third Quarter Results / Highlights, second bullet; Reported vs. Organic Revenue reconciliation, Quarter Ended September 30, Xylem Inc., final organic % change column",
+      "short_excerpt": "flat organically",
+      "first_release_corroboration": "https://www.sec.gov/Archives/edgar/data/1524472/000152447226000146/xyl10272026ex991.htm",
+      "scope_note": "First-release headline says flat organically; reconciliation publishes (0%) at whole-percentage precision. Record 0 at that precision, not the later Form 10-Q organic decline of 0.3%. Neither exceeds 1.0%."
+    },
+    {
+      "id": "VLTO_Q326",
+      "url": "https://investors.veralto.com/2026-10-29-Veralto-Reports-Third-Quarter-2026-Results",
+      "resolved_url": "https://investors.veralto.com/2026-10-29-Veralto-Reports-Third-Quarter-2026-Results",
+      "retrieved_at": "2026-11-10T08:47:24.737098+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "size_bytes": 257770,
+      "sha256": "6cb159f836c715808ee307689808153de0761274148d2fed56ef8e627c424cd9",
+      "published_on": "2026-10-29",
+      "title": "Veralto Reports Third Quarter 2026 Results",
+      "locator": "Key Third Quarter 2026 Results, first bullet; group non-GAAP core sales growth",
+      "short_excerpt": "non-GAAP core sales growth of 5.1%",
+      "scope_note": "Use group core growth of 5.1%, not total sales growth of 7.5% or Water Quality segment core growth of 6.4%."
+    },
+    {
+      "id": "WM_Q326",
+      "url": "https://investors.wm.com/static-files/27084d1f-cc94-4720-97ef-533fae506491",
+      "resolved_url": "https://investors.wm.com/static-files/27084d1f-cc94-4720-97ef-533fae506491",
+      "retrieved_at": "2026-11-10T08:47:29.770801+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "size_bytes": 1120896,
+      "sha256": "7583beaaa39b5ddd74d3f8dfd282945fe34d0c1b12db76267792f726f6daf145",
+      "published_on": "2026-10-27",
+      "title": "WM Announces Third Quarter 2026 Earnings",
+      "locator": "Earnings release PDF page 1, KEY HIGHLIGHTS FOR THE THIRD QUARTER OF 2026, second bullet",
+      "short_excerpt": "Collection and Disposal volume declined 0.4%",
+      "first_release_corroboration": "https://mediaroom.wm.com/2026-10-27-WM-Announces-Third-Quarter-2026-Earnings",
+      "scope_note": "Use unadjusted collection/disposal volume decline of 0.4%; do not substitute workday-adjusted decline of 0.5% in the same bullet or summary table."
+    }
+  ],
+  "review_status": "AI-assisted primary-source inspection; independent human review not performed.",
+  "integrity_scope": "SHA-256 identifies actual downloaded response bytes on the retrieval timestamp. Dynamic HTML may later change. Full original documents are not redistributed; the hash does not authenticate first publication or prove source truth.",
+  "first_release_scope": "Publisher-dated Q3 earnings releases were inspected, with the Xylem SEC earnings-release exhibit and WM dated newsroom copy corroborating dates and scope. No contemporaneous release-day snapshot was captured; original-version identity cannot be authenticated against later silent publisher edits."
+}
